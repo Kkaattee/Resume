@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Резюме — Frontend-разработчик</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <span class="header__logo">Резюме</span>
+    <nav class="header__nav">
+      <a href="#about">О себе</a>
+      <a href="#experience">Опыт</a>
+      <a href="#projects">Проекты</a>
+      <a href="#skills">Навыки</a>
+      <a href="#education">Образование</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero__inner reveal">
+      <p class="hero__label">FRONTEND-РАЗРАБОТЧИК</p>
+      <h1 class="hero__name">Екатерина Лунёва</h1>
+      <p class="hero__role">Специализация: React, TypeScript</p>
+      <div class="hero__actions">
+        <a href="mailto:luneva_0406@mail.ru" class="btn btn--primary">Написать</a>
+        <a href="https://github.com/Kkaattee" target="_blank" rel="noopener" class="btn btn--secondary">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section section--cream">
+    <div class="container reveal">
+      <h2 class="section__title">О себе</h2>
+      <div class="divider"></div>
+      <p class="about__text">
+        Фронтенд-разработчик с опытом промышленной разработки на React и TypeScript.
+        Специализируюсь на построении адаптивных пользовательских интерфейсов и интеграции
+        с REST API. На предыдущем месте работы участвовала в проекте, который привёл
+        к росту продаж на 15%.
+      </p>
+    </div>
+  </section>
+
+  <section id="experience" class="section section--rose">
+    <div class="container reveal">
+      <h2 class="section__title">Опыт работы</h2>
+      <div class="divider"></div>
+
+      <div class="experience">
+        <div class="experience__head">
+          <div>
+            <h3 class="experience__company">WebDev Innovations</h3>
+            <p class="experience__position">Фронтенд-разработчик</p>
+          </div>
+          <p class="experience__period mono">Май 2021 — Январь 2024 · 2 года 9 месяцев</p>
+        </div>
+
+        <ul class="experience__list">
+          <li>Разработка и поддержка пользовательских интерфейсов на React и TypeScript</li>
+          <li>Интеграция фронтенда с REST API</li>
+          <li>Вёрстка адаптивных и кроссбраузерных интерфейсов</li>
+          <li>Оптимизация производительности и рефакторинг существующего кода</li>
+          <li>Взаимодействие с дизайнерами и бэкенд-разработчиками в рамках продуктовых задач</li>
+        </ul>
+
+        <div class="experience__result">
+          <span class="experience__result-number">+15%</span>
+          <span class="experience__result-text">Рост продаж по результатам внедрённых изменений</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section section--mauve">
+    <div class="container reveal">
+      <h2 class="section__title">Проекты</h2>
+      <div class="divider"></div>
+
+      <div class="project-card">
+        <div class="project-card__head">
+          <h3 class="project-card__title">LinguaFlow</h3>
+          <a href="https://github.com/Kkaattee/Linguaflow" target="_blank" rel="noopener" class="project-card__link">github.com/Kkaattee/Linguaflow</a>
+        </div>
+        <p class="project-card__desc">
+          Веб-приложение, построенное на React и Node.js с использованием REST API.
+        </p>
+        <div class="tags">
+          <span class="tag mono">React</span>
+          <span class="tag mono">Node.js</span>
+          <span class="tag mono">REST API</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section section--cream">
+    <div class="container reveal">
+      <h2 class="section__title">Навыки</h2>
+      <div class="divider"></div>
+
+      <div class="skills">
+        <div class="skills__group">
+          <h3 class="skills__title">Уверенно</h3>
+          <div class="tags">
+            <span class="tag mono">JavaScript</span>
+            <span class="tag mono">TypeScript</span>
+            <span class="tag mono">React</span>
+            <span class="tag mono">HTML5</span>
+            <span class="tag mono">CSS3</span>
+            <span class="tag mono">Git</span>
+            <span class="tag mono">REST API</span>
+            <span class="tag mono">Адаптивная вёрстка</span>
+            <span class="tag mono">Кроссбраузерная вёрстка</span>
+          </div>
+        </div>
+
+        <div class="skills__group">
+          <h3 class="skills__title">Также использовала</h3>
+          <div class="tags">
+            <span class="tag tag--muted mono">Redux / Redux Toolkit</span>
+            <span class="tag tag--muted mono">React Router</span>
+            <span class="tag tag--muted mono">Webpack</span>
+            <span class="tag tag--muted mono">Vite</span>
+            <span class="tag tag--muted mono">SCSS / Sass</span>
+            <span class="tag tag--muted mono">ESLint</span>
+            <span class="tag tag--muted mono">Figma</span>
+            <span class="tag tag--muted mono">npm / yarn</span>
+            <span class="tag tag--muted mono">Node.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section section--rose">
+    <div class="container reveal">
+      <h2 class="section__title">Образование</h2>
+      <div class="divider"></div>
+      <div class="education">
+        <h3 class="education__degree">Бакалавр, «Прикладная информатика»</h3>
+        <p class="education__place">ИМСИТ, Краснодар</p>
+        <p class="education__year mono">2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="section section--burgundy">
+    <div class="container reveal">
+      <h2 class="section__title">Контакты</h2>
+      <div class="divider"></div>
+
+      <div class="contacts">
+        <a href="tel:+79284698751" class="contacts__item">
+          <span class="contacts__label mono">ТЕЛЕФОН</span>
+          <span class="contacts__value">+7 (928) 469-87-51</span>
+        </a>
+        <a href="mailto:luneva_0406@mail.ru" class="contacts__item">
+          <span class="contacts__label mono">EMAIL</span>
+          <span class="contacts__value">luneva_0406@mail.ru</span>
+        </a>
+        <a href="https://github.com/Kkaattee" target="_blank" rel="noopener" class="contacts__item">
+          <span class="contacts__label mono">GITHUB</span>
+          <span class="contacts__value">github.com/Kkaattee</span>
+        </a>
+        <div class="contacts__item contacts__item--static">
+          <span class="contacts__label mono">ЛОКАЦИЯ</span>
+          <span class="contacts__value">Краснодар · открыта к удалёнке, гибриду, командировкам</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer footer--burgundy">
+  <div class="container">
+    <p>© 2026. Резюме составлено для рассмотрения вакансий уровня production.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
